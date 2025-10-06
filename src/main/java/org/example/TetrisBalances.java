@@ -2,8 +2,9 @@ package org.example;
 
 import javax.swing.*;
 
-public class TetrisBalances extends JFrame {
 
+public class TetrisBalances extends JFrame {
+// Constructor de la clase TetrisBalances
     public TetrisBalances() {
         setTitle("Tetris");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
